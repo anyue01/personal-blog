@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sunset: #FF6B35;
+  --color-golden: #FFD23F;
+  --color-coral: #FF6B6B;
+  --color-warm-cream: #FFF8E7;
+  --color-deep-brown: #4A2C2A;
+  --color-warm-gray: #6B5E5A;
+  --color-bright-orange: #FF8C42;
+  --color-teal-pop: #4ECDC4;
+  --font-sans: 'Noto Sans SC', sans-serif;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-warm-cream);
+  color: var(--color-deep-brown);
+}
+
+/* Blog article content styles */
+.article-content h1 { font-size: 2rem; font-weight: 900; margin-top: 2rem; margin-bottom: 1rem; color: var(--color-deep-brown); }
+.article-content h2 { font-size: 1.5rem; font-weight: 700; margin-top: 1.75rem; margin-bottom: 0.75rem; color: var(--color-deep-brown); border-left: 4px solid var(--color-sunset); padding-left: 0.75rem; }
+.article-content h3 { font-size: 1.25rem; font-weight: 700; margin-top: 1.5rem; margin-bottom: 0.5rem; }
+.article-content p { margin-bottom: 1rem; line-height: 1.8; color: var(--color-warm-gray); }
+.article-content ul, .article-content ol { margin-bottom: 1rem; padding-left: 1.5rem; }
+.article-content li { margin-bottom: 0.5rem; line-height: 1.7; color: var(--color-warm-gray); }
+.article-content blockquote { border-left: 4px solid var(--color-bright-orange); padding: 1rem 1.25rem; margin: 1.25rem 0; background: #FFF1E6; border-radius: 0 0.5rem 0.5rem 0; font-style: italic; }
+.article-content code { background: #FFF1E6; padding: 0.15rem 0.4rem; border-radius: 0.25rem; font-size: 0.9em; color: var(--color-sunset); }
+.article-content pre { background: #2D2D2D; padding: 1.25rem; border-radius: 0.75rem; overflow-x: auto; margin-bottom: 1.25rem; }
+.article-content pre code { background: none; color: #E8E8E8; padding: 0; }
+.article-content a { color: var(--color-sunset); text-decoration: underline; }
+.article-content img { max-width: 100%; border-radius: 0.75rem; margin: 1rem 0; }
+.article-content hr { border: none; height: 2px; background: linear-gradient(to right, var(--color-sunset), var(--color-coral)); margin: 2rem 0; }
